@@ -8,7 +8,7 @@ defineEmits<{ play: [] }>()
 
       <div class="logo">
         <span class="logo-icon">🏢</span>
-        <h1 class="logo-title">Chulakov<span class="accent">Crossing</span></h1>
+        <h1 class="logo-title">Office<span class="accent">Game</span></h1>
       </div>
 
       <p class="subtitle">

@@ -31,7 +31,7 @@ const ROOM_MIN_Z = -4.5 // задняя стена
 const ROOM_MAX_Z = 9 // передняя стена (вход)
 
 // Рост главного героя в метрах.
-const PLAYER_HEIGHT = 2.2
+const PLAYER_HEIGHT = 3.2
 
 // Позиция игрока при старте игры [x, y, z], в метрах
 const PLAYER_START_POSITION: THREE.Vector3Tuple = [0, 0, 7]
